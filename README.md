@@ -42,7 +42,7 @@ database size and schedule.
 ## Scope
 
 - ✅ Full database, including `auth.users` (they live in the database).
-- ❌ Storage files are NOT included — they live in S3, not Postgres.
+- ❌ Storage files are NOT included — they live in S3, not Postgres. For Storage files, Supabase's bucket versioning (public alpha) now keeps earlier versions of deleted/overwritten files — enable it per bucket; it does not back up your database.
 - ❌ No encryption: the dump is uploaded as-is. R2 buckets are private
   by default, but anyone with your R2 credentials can read it.
 
